@@ -31,6 +31,7 @@ fig.suptitle('中国高温天数变化 (1960-2020)', fontsize=16, fontweight='bo
 # 年份标题
 years = [1960, 1980, 2000, 2020]
 
+
 # 读取并显示每个图像
 for idx, (img_file, year) in enumerate(zip(image_files, years)):
     if os.path.exists(img_file):
